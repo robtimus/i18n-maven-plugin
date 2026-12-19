@@ -65,7 +65,7 @@
     <version.java>11</version.java>
 
     <version.freemarker>2.3.35</version.freemarker>
-    <version.maven>3.9.16</version.maven>
+    <version.maven>3.10.3</version.maven>
     <version.maven-annotations>3.16.0</version.maven-annotations>
 
     <version.plugin.maven>3.16.0</version.plugin.maven>
@@ -298,15 +298,6 @@
     </profile>
 
     <profile>
-      <id>maven-3.9.0</id>
-
-      <properties>
-        <version.maven>3.9.0</version.maven>
-        <version.maven-annotations>3.13.1</version.maven-annotations>
-      </properties>
-    </profile>
-
-    <profile>
       <id>maven-3.9.8</id>
 
       <properties>
@@ -316,10 +307,20 @@
     </profile>
 
     <profile>
+      <id>maven-3.9.16</id>
+
+      <properties>
+        <version.maven>3.9.16</version.maven>
+        <version.maven-annotations>3.15.2</version.maven-annotations>
+      </properties>
+    </profile>
+
+    <profile>
       <id>maven-4</id>
 
       <properties>
-        <version.maven>4.0.0-rc-6</version.maven>
+        <version.maven>4.0.0-rc-7</version.maven>
+        <version.maven-annotations>4.0.0-beta-3</version.maven-annotations>
       </properties>
     </profile>
   </profiles>
